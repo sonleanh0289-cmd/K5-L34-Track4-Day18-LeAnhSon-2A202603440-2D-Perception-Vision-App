@@ -6,3 +6,6 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+dataset_kaggle/
+data_car/
+cars-detection.zip

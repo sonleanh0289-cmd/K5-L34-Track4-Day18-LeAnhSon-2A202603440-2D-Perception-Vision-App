@@ -1,0 +1,4 @@
+Error 1 (docs/errors/error_1.png): file=kaggle_0028_6bc019fc59fce6bc.jpg, GT=6, Pred=2, TP=1, FP=1, FN=5, missed=['Car', 'Car', 'Car', 'Car', 'Car'], false_pos=[('Truck', 0.23)], misclass=[('Car', 'Truck', 0.23)]
+Error 2 (docs/errors/error_2.png): file=kaggle_0025_621edf1632f6f63c.jpg, GT=4, Pred=1, TP=1, FP=0, FN=3, missed=['Car', 'Car', 'Car'], false_pos=[], misclass=[]
+Error 3 (docs/errors/error_3.png): file=kaggle_0015_31d30eccf56cac5f.jpg, GT=8, Pred=5, TP=3, FP=2, FN=5, missed=['Motorcycle', 'Motorcycle', 'Motorcycle', 'Motorcycle', 'Motorcycle'], false_pos=[('Motorcycle', 0.39), ('Motorcycle', 0.22)], misclass=[]
+Error 4 (docs/errors/error_4.png): file=custom_0004_vn_7.jpg, GT=8, Pred=8, TP=5, FP=3, FN=3, missed=['Car', 'Car', 'Motorcycle'], false_pos=[('Car', 0.31), ('Car', 0.3), ('Motorcycle', 0.25)], misclass=[]

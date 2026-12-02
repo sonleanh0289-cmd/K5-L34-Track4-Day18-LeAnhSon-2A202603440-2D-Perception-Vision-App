@@ -1,0 +1,14 @@
+=== DATASET AUDIT REPORT ===
+Raw Kaggle files found : 1254
+Custom files found     : 14
+Unique base source IDs : 641
+Cross-split overlaps in raw data : 0
+Duplicate/augmented copies removed: {'train': 439, 'test': 63, 'val': 125}
+Post-clean leakage (train∩val / train∩test / val∩test): 0 / 0 / 0
+Label format warnings  : 0
+
+=== CLEAN SPLIT SUMMARY ===
+train:  445 images (custom=6, kaggle=439) |  863 boxes | Ambulance=85, Bus=99, Car=479, Motorcycle=103, Truck=97
+val  :  127 images (custom=2, kaggle=125) |  236 boxes | Ambulance=32, Bus=23, Car=125, Motorcycle=26, Truck=30
+test :   69 images (custom=6, kaggle=63) |  159 boxes | Ambulance=9, Bus=21, Car=99, Motorcycle=20, Truck=10
+TOTAL:  641 images | 1258 boxes

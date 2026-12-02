@@ -1,0 +1,9 @@
+model: yolo26n.pt
+device: cpu
+epochs: 12
+imgsz: 256
+batch: 8
+seed: 0
+elapsed_sec: 818.9
+save_dir: G:\K5-L34-Track4-Day18-LeAnhSon-2A202603440-2D-Perception-Vision-App\runs\detect\vehicle_det
+weights_mb: 5.41

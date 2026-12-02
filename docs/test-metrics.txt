@@ -1,0 +1,28 @@
+Kết quả test: mAP50 = 0.740, mAP50-95 = 0.543, Precision = 0.723, Recall = 0.623, F1 = 0.669
+
+Test images     : 69
+Total GT boxes  : 159
+Locked conf     : 0.20 (from models/conf.txt, selected on val)
+Image size      : 256
+IoU threshold   : 0.5
+Overall counts  : TP=99, FP=38, FN=60
+Avg latency     : 67.7 ms/image (CPU/device default)
+Images w/ error : 43 / 69
+
+=== PER-CLASS OPERATING POINT (conf=0.20, IoU>=0.5) ===
+Class        |   GT   TP   FP   FN |   Prec    Rec     F1
+----------------------------------------------------------
+Ambulance    |    9    8    9    1 |  0.471  0.889  0.615
+Bus          |   21   18    6    3 |  0.750  0.857  0.800
+Car          |   99   60   17   39 |  0.779  0.606  0.682
+Motorcycle   |   20    9    4   11 |  0.692  0.450  0.545
+Truck        |   10    4    2    6 |  0.667  0.400  0.500
+
+=== CUSTOM TEST SUBSET ONLY (6 images, GT=30 boxes) ===
+Custom test (conf=0.20): TP=21, FP=3, FN=9 | Precision=0.875, Recall=0.700, F1=0.778
+
+=== EXPORTED ERROR CASES ===
+Error 1 (docs/errors/error_1.png): file=kaggle_0028_6bc019fc59fce6bc.jpg, GT=6, Pred=2, TP=1, FP=1, FN=5, missed=['Car', 'Car', 'Car', 'Car', 'Car'], false_pos=[('Truck', 0.23)], misclass=[('Car', 'Truck', 0.23)]
+Error 2 (docs/errors/error_2.png): file=kaggle_0025_621edf1632f6f63c.jpg, GT=4, Pred=1, TP=1, FP=0, FN=3, missed=['Car', 'Car', 'Car'], false_pos=[], misclass=[]
+Error 3 (docs/errors/error_3.png): file=kaggle_0015_31d30eccf56cac5f.jpg, GT=8, Pred=5, TP=3, FP=2, FN=5, missed=['Motorcycle', 'Motorcycle', 'Motorcycle', 'Motorcycle', 'Motorcycle'], false_pos=[('Motorcycle', 0.39), ('Motorcycle', 0.22)], misclass=[]
+Error 4 (docs/errors/error_4.png): file=custom_0004_vn_7.jpg, GT=8, Pred=8, TP=5, FP=3, FN=3, missed=['Car', 'Car', 'Motorcycle'], false_pos=[('Car', 0.31), ('Car', 0.3), ('Motorcycle', 0.25)], misclass=[]
